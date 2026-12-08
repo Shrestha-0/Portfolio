@@ -1,0 +1,356 @@
+/* =====================================================================
+   PORTFOLIO · style.css
+   1 Colours  2 Base  3 Header  4 Buttons  5 Hero  6 Services
+   7 About  8 Skills  9 Education  10 Projects  11 Contact  12 Footer
+   13 Media queries
+   ===================================================================== */
+
+/* ---------- 1. Colours (change these to make it yours) ---------- */
+:root {
+  --bg: #F7F5F0;
+  --bg-alt: #EDE8DD;
+  --text: #1A1D2E;
+  --muted: #5A5F73;
+  --primary: #6D4AA8;
+  --accent: #FF7A45;
+  --card: #FFFFFF;
+}
+
+/* ---------- 2. Base look ---------- */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+}
+img { display: block; max-width: 100%; }
+a { color: var(--primary); }
+h1, h2, h3 { margin: 0 0 12px; line-height: 1.2; }
+p { margin: 0 0 14px; }
+
+.wrap { width: 100%; max-width: 70rem; margin: 0 auto; padding: 0 1.25rem; }
+.section { padding: 4rem 0; scroll-margin-top: 4rem; }
+.section-alt { background: var(--bg-alt); }
+.section-title { font-size: 2rem; text-align: center; }
+.section-title::after {
+  content: "";
+  display: block;
+  width: 3.5rem;
+  height: 4px;
+  margin: 8px auto 0;
+  background: var(--accent);
+}
+.section-intro { margin-bottom: 2rem; text-align: center; color: var(--muted); }
+
+/* ---------- 3. Header (sticky) ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--card);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+}
+.logo { font-size: 1.6rem; font-weight: 700; text-decoration: none; }
+.logo span { color: var(--accent); }
+
+.nav-links { display: flex; gap: 1.5rem; }
+.nav-links a {
+  padding-bottom: 4px;
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--text);
+  border-bottom: 3px solid transparent;
+  transition: color 0.2s, border-bottom-color 0.2s;
+}
+.nav-links a:hover {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+}
+
+/* ---------- 4. Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: #fff;
+  background: var(--primary);
+  border: 2px solid var(--primary);
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.btn:hover { transform: translateY(-3px) scale(1.05); }
+.btn:active { transform: scale(0.96); }
+.btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.btn-outline { color: var(--primary); background: transparent; }
+
+/* ---------- 5. Hero (full screen + animation) ---------- */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(2rem); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  min-height: 30rem;
+  padding: 0 1.25rem;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(135deg, var(--text), var(--primary));
+}
+.eyebrow {
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--accent);
+  animation: fade-up 1s ease both;
+}
+.hero h1 {
+  font-size: clamp(2.2rem, 7vw, 4.5rem);
+  animation: fade-up 1s ease 0.2s both;
+}
+.tagline {
+  max-width: 35rem;
+  font-size: 1.2rem;
+  color: #E8E4DA;
+  animation: fade-up 1s ease 0.4s both;
+}
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  animation: fade-up 1s ease 0.6s both;
+}
+.hero .btn { color: var(--primary); background: #fff; border-color: #fff; }
+.hero .btn-outline { color: #fff; background: transparent; }
+
+/* ---------- 6. Services (Flexbox) ---------- */
+.services { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+.service {
+  flex: 1 1 15rem;
+  padding: 1.75rem;
+  text-align: center;
+  background: var(--card);
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.service:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(109, 74, 168, 0.25);
+}
+.icon { font-size: 2.5rem; }
+.service p { margin: 0; color: var(--muted); }
+
+/* ---------- 7. About (two columns) ---------- */
+.about { display: flex; align-items: center; gap: 3rem; }
+.about-photo img {
+  width: 15rem;
+  height: 15rem;
+  object-fit: cover;
+  border: 5px solid var(--primary);
+  border-radius: 50%;
+}
+.about-text { flex: 1; }
+.about-text p { color: var(--muted); }
+
+/* ---------- 8. Skills ---------- */
+.skills { max-width: 40rem; margin: 0 auto; }
+.skill { margin-bottom: 1.25rem; }
+.skill-name { display: flex; justify-content: space-between; font-weight: 600; }
+progress { width: 100%; height: 0.8rem; accent-color: var(--primary); }
+.bar { height: 0.8rem; background: #D5CFC2; border-radius: 1rem; }
+.bar-fill { height: 100%; background: var(--primary); border-radius: 1rem; }
+.w70 { width: 70%; }
+.w80 { width: 80%; }
+
+/* ---------- 9. Education: timeline + table ---------- */
+.timeline {
+  position: relative;
+  max-width: 40rem;
+  margin: 0 auto 3rem;
+  padding: 0 0 0 2rem;
+  list-style: none;
+}
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0.4rem;
+  width: 0.2rem;
+  background: var(--primary);
+}
+.timeline li { position: relative; margin-bottom: 1.5rem; }
+.timeline li::before {
+  content: "";
+  position: absolute;
+  top: 0.4rem;
+  left: -2rem;
+  width: 1rem;
+  height: 1rem;
+  background: var(--accent);
+  border-radius: 50%;
+}
+.timeline time { display: block; font-weight: 700; color: var(--primary); }
+.timeline p { margin: 0; color: var(--muted); }
+
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: var(--card); }
+caption { padding: 0.6rem; color: var(--muted); caption-side: bottom; }
+th, td { padding: 0.6rem 0.9rem; text-align: left; border: 1px solid #D5CFC2; }
+th { text-align: center; color: #fff; background: var(--primary); }
+tbody tr:nth-child(even) { background: var(--bg-alt); }
+
+/* ---------- 10. Projects (CSS Grid) ---------- */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+.project {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--card);
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.project:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(109, 74, 168, 0.3);
+}
+
+/* the picture is the parent for the dark overlay */
+.thumb { position: relative; }
+.thumb img { width: 100%; height: 12rem; object-fit: cover; }
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 1rem;
+  text-align: center;
+  color: #fff;
+  background: rgba(26, 29, 46, 0.85);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.overlay p { margin: 0; }
+.project:hover .overlay,
+.project:focus-within .overlay { opacity: 1; }
+
+.project-body { flex: 1; padding: 1.2rem; }
+.project-body p { color: var(--muted); }
+.project-body a { font-weight: 600; }
+.tags span {
+  display: inline-block;
+  margin: 0 4px 8px 0;
+  padding: 2px 12px;
+  font-size: 0.8rem;
+  background: var(--bg-alt);
+  border-radius: 20px;
+}
+
+/* ---------- 11. Contact form + map ---------- */
+.contact-form {
+  max-width: 45rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  background: var(--card);
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+fieldset {
+  min-width: 0;
+  margin: 0 0 1.25rem;
+  padding: 1rem;
+  border: 2px solid #D5CFC2;
+  border-radius: 10px;
+}
+legend { padding: 0 8px; font-weight: 600; color: var(--primary); }
+
+.form-row { display: flex; flex-direction: column; gap: 6px; margin-bottom: 1rem; }
+label { font-weight: 600; }
+.hint { font-size: 0.8rem; color: var(--muted); }
+
+.field {
+  padding: 0.7rem;
+  font: inherit;
+  background: var(--card);
+  border: 2px solid #D5CFC2;
+  border-radius: 8px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.field:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(109, 74, 168, 0.2);
+}
+.field:focus:valid { border-color: green; }
+.field:focus:invalid { border-color: red; }
+
+.options { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; margin-bottom: 1rem; }
+.options label { font-weight: 400; }
+
+.map iframe {
+  display: block;
+  width: 100%;
+  max-width: 45rem;
+  height: 22rem;
+  margin: 0 auto;
+  border: 0;
+  border-radius: 14px;
+}
+
+/* ---------- 12. Footer ---------- */
+.site-footer { padding: 1.5rem 0; text-align: center; color: #E8E4DA; background: var(--text); }
+.site-footer p { margin: 0 0 12px; }
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin: 0 0 12px;
+  padding: 0;
+  list-style: none;
+}
+.site-footer a { color: #fff; text-decoration: none; transition: color 0.1s; }
+.site-footer a:hover { color: var(--accent); }
+
+/* ---------- 13. Media queries ---------- */
+/* Tablet and mobile: 768px and smaller */
+@media (max-width: 48rem) {
+  .section { padding: 3rem 0; scroll-margin-top: 6rem; }
+  .nav { flex-direction: column; gap: 8px; }
+  .nav-links { flex-wrap: wrap; justify-content: center; gap: 12px 16px; }
+  .about { flex-direction: column; gap: 1.5rem; text-align: center; }
+}
+
+/* Desktop: 1024px and bigger */
+@media (min-width: 64rem) {
+  .section { padding: 5rem 0; }
+  .featured { grid-column: span 2; }
+}

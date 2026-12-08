@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prasun | Portfolio</title>
+  <link rel="icon" href="images/favicon.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <div class="wrap nav">
+      <a href="#top" class="logo">Prasun<span>Shrestha</span></a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <p class="eyebrow">Welcome to my portfolio</p>
+      <h1>Hi, I am Prasun Shrestha</h1>
+      <p class="tagline">I build simple, clean and responsive websites with HTML and CSS.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Hire Me</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2 class="section-title">What I Do</h2>
+        <p class="section-intro">Three things I enjoy doing</p>
+
+        <div class="services">
+          <article class="service">
+            <div class="icon">🎨</div>
+            <h3>Web Design</h3>
+            <p>Clean layouts with good colours and easy-to-read text.</p>
+          </article>
+          <article class="service">
+            <div class="icon">💻</div>
+            <h3>Web Development</h3>
+            <p>Hand-written HTML and CSS with no frameworks.</p>
+          </article>
+          <article class="service">
+            <div class="icon">📱</div>
+            <h3>Responsive Sites</h3>
+            <p>Pages that look good on phones, tablets and computers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="about">
+      <div class="wrap about">
+        <div class="about-photo">
+          <img src="images/avatar.svg" alt="Portrait of Your Name">
+        </div>
+        <div class="about-text">
+          <h2>Hello, I'm Prasun Shrestha</h2>
+          <p>I am a student who loves coding and problem solving. I learned HTML and CSS this year and enjoy building simple website layouts.</p>
+          <p>Outside coding I like exploring new things and visiting new places.</p>
+          <a href="#contact" class="btn">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="wrap">
+        <h2 class="section-title">My Skills</h2>
+        <p class="section-intro">How comfortable I am with each one</p>
+
+        <div class="skills">
+          <div class="skill">
+            <div class="skill-name"><label for="html-skill">HTML</label><span>90%</span></div>
+            <progress id="html-skill" value="90" max="100">90%</progress>
+          </div>
+
+          <div class="skill">
+            <div class="skill-name"><label for="css-skill">CSS</label><span>85%</span></div>
+            <progress id="css-skill" value="85" max="100">85%</progress>
+          </div>
+
+          <div class="skill">
+            <div class="skill-name"><span>Netwroking</span><span>80%</span></div>
+            <div class="bar"><div class="bar-fill w80"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-name"><span>Python</span><span>70%</span></div>
+            <div class="bar"><div class="bar-fill w70"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="education">
+      <div class="wrap">
+        <h2 class="section-title">Education and Experience</h2>
+        <p class="section-intro">My journey so far</p>
+
+        <ol class="timeline">
+          <li>
+            <time>2026 - Present</time>
+            <h3>Bachelor Level Student</h3>
+            <p>Studying BSc.csIT at Techspire College.</p>
+          </li>
+          <li>
+            <time>2024 - 2025</time>
+            <h3>+2 Higher Secondary</h3>
+            <p>Completed higher secondary education at Eager Bridge.</p>
+          </li>
+        </ol>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Academic record and certificates</caption>
+            <thead>
+              <tr>
+                <th rowspan="2">Level</th>
+                <th colspan="2">Details</th>
+                <th rowspan="2">Result</th>
+              </tr>
+              <tr>
+                <th>Institution</th>
+                <th>Year</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Secondary (SEE)</td>
+                <td>Valley Meridian Academy </td>
+                <td>2023</td>
+                <td>3.47 GPA</td>
+              </tr>
+              <tr>
+                <td>Certified Computer Basics</td>
+                <td>Neo Bridge</td>
+                <td>2023</td>
+                <td>Pass</td>
+              </tr>
+              <tr>
+                <td>Higher Secondary (+2)</td>
+                <td>Eager Bridge</td>
+                <td>2025</td>
+                <td>3.53 GPA</td>
+              </tr>
+              <tr>
+                <td>Certified Barista</td>
+                <td>Mokshey Cafe</td>
+                <td>2026</td>
+                <td>Pass</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="wrap">
+        <h2 class="section-title">My Projects</h2>
+        <p class="section-intro">Things I have built</p>
+
+        <div class="projects">
+
+          <article class="project featured">
+            <div class="thumb">
+              <img src="images\Project1.png" alt="Preview of the Clothee online store">
+              <div class="overlay"><p>A full online store front end with product grid, cart and checkout.</p></div>
+            </div>
+            <div class="project-body">
+              <h3>Clothee Online Store</h3>
+              <p>A five-page store with filters, product cards, a cart table and a checkout form.</p>
+              <p class="tags"><span>HTML</span><span>CSS Grid</span><span>Flexbox</span></p>
+              <a href="https://github.com/" target="_blank">View project →</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="thumb">
+              <img src="images/project2.svg" alt="Preview of the personal blog layout">
+              <div class="overlay"><p>A reading-friendly blog layout with a sidebar.</p></div>
+            </div>
+            <div class="project-body">
+              <h3>Personal Blog</h3>
+              <p>Simple two-column blog with clear text.</p>
+              <p class="tags"><span>HTML</span><span>CSS</span></p>
+              <a href="https://github.com/" target="_blank">View project →</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="thumb">
+              <img src="images/project3.svg" alt="Preview of the restaurant landing page">
+              <div class="overlay"><p>Menu, gallery and booking form for a restaurant.</p></div>
+            </div>
+            <div class="project-body">
+              <h3>Restaurant Page</h3>
+              <p>One-page site with a hero, menu cards and a form.</p>
+              <p class="tags"><span>HTML</span><span>Flexbox</span><span>Forms</span></p>
+              <a href="https://github.com/" target="_blank">View project →</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="thumb">
+              <img src="images/project4.svg" alt="Preview of the dashboard design">
+              <div class="overlay"><p>A static dashboard layout built with CSS Grid.</p></div>
+            </div>
+            <div class="project-body">
+              <h3>Dashboard Design</h3>
+              <p>Grid layout with cards and colour variables.</p>
+              <p class="tags"><span>CSS Grid</span><span>Variables</span></p>
+              <a href="https://github.com/" target="_blank">View project →</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="thumb">
+              <img src="images/project5.svg" alt="Preview of the event invitation page">
+              <div class="overlay"><p>Invitation page with CSS animations.</p></div>
+            </div>
+            <div class="project-body">
+              <h3>Event Invitation</h3>
+              <p>A colourful page using keyframes and transitions.</p>
+              <p class="tags"><span>Animation</span><span>Transition</span></p>
+              <a href="https://github.com/" target="_blank">View project →</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="thumb">
+              <img src="images/project6.svg" alt="Preview of the travel photo gallery">
+              <div class="overlay"><p>A responsive photo gallery of places I visited.</p></div>
+            </div>
+            <div class="project-body">
+              <h3>Travel Gallery</h3>
+              <p>Gallery that changes from one to four columns.</p>
+              <p class="tags"><span>HTML</span><span>Responsive</span></p>
+              <a href="https://github.com/" target="_blank">View project →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+    <section class="section section-alt" id="contact">
+      <div class="wrap">
+        <h2 class="section-title">Contact Me</h2>
+        <p class="section-intro">Fields marked with * are required</p>
+
+        <form class="contact-form" action="#" method="get">
+
+          <fieldset>
+            <legend>Your Details</legend>
+
+            <div class="form-row">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" class="field" placeholder="Your name" required minlength="2">
+            </div>
+
+            <div class="form-row">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" class="field" placeholder="you@example.com" required>
+            </div>
+
+            <div class="form-row">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" class="field" placeholder="9800000000" pattern="[0-9+ ]{7,15}">
+              <span class="hint">Digits only, 7 to 15 characters.</span>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Your Message</legend>
+
+            <div class="form-row">
+              <label for="subject">Subject *</label>
+              <select id="subject" name="subject" class="field" required>
+                <option value="">Choose a subject</option>
+                <option value="project">New project</option>
+                <option value="job">Job opportunity</option>
+                <option value="question">General question</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <p>Preferred contact method</p>
+            <div class="options">
+              <input type="radio" id="method-email" name="method" value="email" checked>
+              <label for="method-email">Email</label>
+
+              <input type="radio" id="method-phone" name="method" value="phone">
+              <label for="method-phone">Phone</label>
+
+              <input type="radio" id="method-either" name="method" value="either">
+              <label for="method-either">Either</label>
+            </div>
+
+            <div class="form-row">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" class="field" rows="5" placeholder="Say hello..." required minlength="10"></textarea>
+            </div>
+
+            <div class="options">
+              <input type="checkbox" id="subscribe" name="subscribe" value="yes">
+              <label for="subscribe">Subscribe to updates</label>
+            </div>
+          </fieldset>
+
+          <button class="btn" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul class="social">
+        <li><a href="https://github.com/Shrestha-0" target="_blank">GitHub</a></li>
+        <li><a href="www.linkedin.com/in/prasun-shrestha-52636642b" target="_blank">LinkedIn</a></li>
+        <li><a href="https://www.facebook.com/" target="_blank">Facebook</a></li>
+        <li><a href="https://www.instagram.com/" target="_blank">Instagram</a></li>
+      </ul>
+      <p>&copy; 2026 Prasun Shrestha. All rights reserved.</p>
+      <a href="#top">↑ Back to top</a>
+    </div>
+  </footer>
+
+</body>
+</html>
